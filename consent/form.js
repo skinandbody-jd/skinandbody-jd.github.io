@@ -20,8 +20,8 @@
   }
   function pair(bold, rest) {
     var p = el("span");
-    if (bold) p.appendChild(el("strong", { text: bold + " " }));
-    p.appendChild(document.createTextNode(rest));
+    if (bold) p.appendChild(el("strong", { text: rest ? bold + " " : bold }));
+    if (rest) p.appendChild(document.createTextNode(rest));
     return p;
   }
   function today() {
@@ -106,12 +106,13 @@
       root.appendChild(el("h2", { text: t.additional }));
     }
     root.appendChild(el("h2", { text: t.part_a.heading }));
-    root.appendChild(el("p", { text: t.part_a.intro }));
-    root.appendChild(el("ul", {}, t.part_a.bullets.map(function (b) { return el("li", {}, [pair(b[0], b[1])]); })));
+    if (t.part_a.intro) root.appendChild(el("p", { text: t.part_a.intro }));
+    (t.part_a.paragraphs || []).forEach(function (text) { root.appendChild(el("p", { text: text })); });
+    if (t.part_a.bullets) root.appendChild(el("ul", {}, t.part_a.bullets.map(function (b) { return el("li", {}, [pair(b[0], b[1])]); })));
     if (t.part_a.choice_note) root.appendChild(el("p", { class: "note", text: t.part_a.choice_note }));
     root.appendChild(el("fieldset", {}, ["agree", "disagree"].map(function (k) { return radio("a", k, t.part_a.options[k]); })));
     root.appendChild(el("h2", { text: t.part_b.heading }));
-    root.appendChild(el("p", { text: t.part_b.intro }));
+    if (t.part_b.intro) root.appendChild(el("p", { text: t.part_b.intro }));
     root.appendChild(el("fieldset", {}, ["yes", "no_face", "no"].map(function (k) { return radio("b", k, t.part_b.options[k]); })));
     root.appendChild(el("p", { text: t.part_b.after }));
     root.appendChild(el("h2", { text: t.signature.heading }));
