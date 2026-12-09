@@ -20,4 +20,7 @@ button.submit { width: 100%; font: inherit; font-weight: 600; padding: 14px; mar
 button.submit:disabled { opacity: .45; }
 .error { color: #a1281b; margin-top: 10px; }
 .thanks { font-size: 1.15em; padding: 24px 0; }
+h3 { font-size: 1em; margin: 18px 0 4px; }
+.label { color: #6b625b; font-size: .85em; }
+.note { font-style: italic; }
 .draft { background: #fff1c2; border: 1px solid #e0c060; padding: 8px 12px; border-radius: 10px; font-weight: 600; }

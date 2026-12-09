@@ -1,0 +1,223 @@
+{
+ "form": "consent",
+ "number": 2,
+ "label": "v2",
+ "public": false,
+ "face_reality_text": true,
+ "section1_file": "consent/section1_v2.json",
+ "source": "Section 1 = Face Reality's official English Acne Treatment Consent: NOT in this file — the bot reads it from private data, the page fetches it from the bot's Apps Script at load time. Sections 2-3 = her own additional consent. Her decision 2026-12-08: no separate Face Reality permission needed.",
+ "business": {
+  "name": "Skin and Body by Julia Donis",
+  "person": "Julia Donis, Licensed Esthetician",
+  "email": "skinandbodyassistant@gmail.com"
+ },
+ "en": {
+  "title": "New Client Consent",
+  "date_label": "Date",
+  "part_a": {
+   "heading": "Section 2. Progress photos, records and AI-assisted notes",
+   "intro": "This also covers photos of other treated areas (for example back or chest).",
+   "bullets": [
+    [
+     "What is kept:",
+     "my photos, my intake form, treatment notes, the products and home-care routine recommended to me, and health details I share (for example medications, allergies, pregnancy, skin conditions)."
+    ],
+    [
+     "How it is used:",
+     "only for my care, to plan my treatments and to review how well treatments work. It is not sold or shared with anyone else, unless the law requires it or I give written permission."
+    ],
+    [
+     "How it is stored:",
+     "in encrypted, password-protected storage that only Julia Donis can access."
+    ],
+    [
+     "AI-assisted notes:",
+     "Julia Donis uses AI-assisted software to help write and organize treatment notes. My name and contact details are removed before notes are processed. My photos are not shared with AI services."
+    ],
+    [
+     "My choices:",
+     "I may ask to see my records, ask for a copy, or ask for my photos to be deleted at any time, subject to record-keeping the law requires. I can withdraw this consent in writing; this does not affect records made before that."
+    ],
+    [
+     "",
+     "Records are kept for 7 years after my last visit, then deleted."
+    ],
+    [
+     "",
+     "I understand that esthetic treatments are not medical treatment, and photos are taken for progress tracking, not for diagnosis."
+    ]
+   ],
+   "options": {
+    "agree": [
+     "I agree",
+     "to progress photos and stored treatment records as described above."
+    ],
+    "disagree": [
+     "I do not agree.",
+     "No photos will be taken; only basic treatment notes will be kept."
+    ]
+   },
+   "choice_note": "My choice below decides whether photos are taken; it applies to the photo consent in Section 1 as well."
+  },
+  "part_b": {
+   "heading": "Section 3. Sharing before-and-after photos (optional)",
+   "intro": "This is a separate choice. Saying no does not affect my treatments in any way.",
+   "options": {
+    "yes": [
+     "Yes,",
+     "my before-and-after photos may be shared on Instagram, the website and other marketing."
+    ],
+    "no_face": [
+     "Yes, but only if my face cannot be recognized",
+     "(eyes covered or cropped to the treated area)."
+    ],
+    "no": [
+     "No,",
+     "my photos may not be shared publicly."
+    ]
+   },
+   "after": "My name will never be shown or tagged without my separate permission. If I change my mind, I can tell Julia Donis in writing; my photos will not be used in new posts, and existing posts will be removed within 30 days where possible."
+  },
+  "signature": {
+   "heading": "Signature (covers Sections 1, 2 and 3)",
+   "name_label": "Full name (typed)",
+   "minor_switch": "I am signing as the parent or guardian of a client under 18",
+   "client_name_label": "Client's full name",
+   "guardian_label": "Parent or guardian full name (typed)",
+   "checkbox": "I am 18 or older, I have read this form, and typing my name above is my electronic signature, with the same effect as a handwritten signature.",
+   "minor_note": "Signed by a parent or guardian on behalf of the client.",
+   "paper": {
+    "client_name": "Client full name (print)",
+    "date": "Date",
+    "address": "Address",
+    "city": "City",
+    "state": "State",
+    "zip": "ZIP",
+    "client_sig": "Client signature",
+    "guardian": "If the client is under 18 — parent or guardian full name (print)",
+    "guardian_sig": "Parent or guardian signature",
+    "esthetician_sig": "Esthetician signature",
+    "initials": "Initials"
+   }
+  },
+  "button": "Sign and submit",
+  "thanks": "Thank you! Your consent has been saved. You can ask for a copy any time.",
+  "errors": {
+   "fill": "Please choose an answer in Part A and Part B, type the full name and tick the box.",
+   "link": "This link is not complete. Please open the link you received again.",
+   "send": "Could not send. Please check the connection and try again.",
+   "later": "Too many submissions right now. Please try again in an hour."
+  },
+  "draft": "DRAFT — test only. Please do not sign.",
+  "s1_heading": "Section 1. Acne Treatment Consent (Face Reality — official text)",
+  "s1_note": "",
+  "s1_online_note": "Tick each item to initial it.",
+  "s1_photo_note": "(Your name: the full name you type in the signature below.)",
+  "additional": "Additional consent — Skin and Body by Julia Donis"
+ },
+ "ru": {
+  "title": "Согласие нового клиента",
+  "date_label": "Дата",
+  "part_a": {
+   "heading": "Раздел 2. Фото прогресса, хранение записей и записи с помощью ИИ",
+   "intro": "Это также относится к фото других обрабатываемых зон (например, спины или груди).",
+   "bullets": [
+    [
+     "Что хранится:",
+     "мои фото, анкета, записи о процедурах, рекомендованные продукты и домашний уход, а также сведения о здоровье, которые я сообщаю (например, лекарства, аллергии, беременность, состояние кожи)."
+    ],
+    [
+     "Как используется:",
+     "только для моего ухода — чтобы планировать процедуры и оценивать их эффективность. Информация не продаётся и не передаётся другим, кроме случаев, когда этого требует закон или есть моё письменное разрешение."
+    ],
+    [
+     "Как хранится:",
+     "в зашифрованном хранилище с паролем, доступ только у Julia Donis."
+    ],
+    [
+     "Записи с помощью ИИ:",
+     "Julia Donis использует программу с искусственным интеллектом, чтобы оформлять и упорядочивать записи о процедурах. Моё имя и контакты удаляются до обработки. Мои фото не передаются сервисам ИИ."
+    ],
+    [
+     "Мои права:",
+     "я могу в любой момент попросить показать мои записи, выдать копию или удалить мои фото, с учётом требований закона о хранении записей. Я могу отозвать это согласие письменно; это не затрагивает записи, сделанные ранее."
+    ],
+    [
+     "",
+     "Записи хранятся 7 лет после моего последнего визита, затем удаляются."
+    ],
+    [
+     "",
+     "Я понимаю, что косметические процедуры не являются медицинским лечением, а фото делаются для отслеживания прогресса, а не для постановки диагноза."
+    ]
+   ],
+   "options": {
+    "agree": [
+     "Я согласен(на)",
+     "на фото прогресса и хранение записей, как описано выше."
+    ],
+    "disagree": [
+     "Я не согласен(на).",
+     "Фото не делаются; хранятся только основные записи о процедурах."
+    ]
+   },
+   "choice_note": "Мой выбор ниже определяет, делаются ли фото; он относится и к согласию на фото в разделе 1."
+  },
+  "part_b": {
+   "heading": "Раздел 3. Публикация фото «до и после» (по желанию)",
+   "intro": "Это отдельное решение. Отказ никак не влияет на мои процедуры.",
+   "options": {
+    "yes": [
+     "Да,",
+     "мои фото «до и после» можно публиковать в Instagram, на сайте и в другой рекламе."
+    ],
+    "no_face": [
+     "Да, но только если меня нельзя узнать",
+     "(глаза закрыты или показана только обработанная зона)."
+    ],
+    "no": [
+     "Нет,",
+     "мои фото нельзя публиковать."
+    ]
+   },
+   "after": "Моё имя никогда не указывается и не отмечается без моего отдельного разрешения. Если я передумаю, я могу письменно сообщить Julia Donis: мои фото не будут использоваться в новых публикациях, а существующие будут удалены в течение 30 дней, где это возможно."
+  },
+  "signature": {
+   "heading": "Подпись (относится к разделам 1, 2 и 3)",
+   "name_label": "Полное имя (печатными буквами)",
+   "minor_switch": "Я подписываю как родитель или опекун клиента младше 18 лет",
+   "client_name_label": "Полное имя клиента",
+   "guardian_label": "Полное имя родителя или опекуна (печатными буквами)",
+   "checkbox": "Мне 18 лет или больше, я прочитал(а) эту форму, и моё имя, введённое выше, является моей электронной подписью и имеет ту же силу, что и подпись от руки.",
+   "minor_note": "Подписано родителем или опекуном от имени клиента.",
+   "paper": {
+    "client_name": "Полное имя клиента (печатными буквами)",
+    "date": "Дата",
+    "address": "Адрес",
+    "city": "Город",
+    "state": "Штат",
+    "zip": "Почтовый индекс",
+    "client_sig": "Подпись клиента",
+    "guardian": "Если клиенту меньше 18 лет — полное имя родителя или опекуна",
+    "guardian_sig": "Подпись родителя или опекуна",
+    "esthetician_sig": "Подпись эстетиста",
+    "initials": "Инициалы"
+   }
+  },
+  "button": "Подписать и отправить",
+  "thanks": "Спасибо! Ваше согласие сохранено. Вы можете попросить копию в любое время.",
+  "errors": {
+   "fill": "Пожалуйста, выберите ответ в части A и части B, введите полное имя и поставьте отметку.",
+   "link": "Ссылка неполная. Откройте, пожалуйста, полученную ссылку ещё раз.",
+   "send": "Не удалось отправить. Проверьте интернет и попробуйте ещё раз.",
+   "later": "Сейчас слишком много отправок. Попробуйте, пожалуйста, через час."
+  },
+  "draft": "ЧЕРНОВИК — только для теста. Пожалуйста, не подписывайте.",
+  "s1_heading": "Раздел 1. Acne Treatment Consent (Face Reality)",
+  "s1_note": "Раздел 1 — официальный текст Face Reality на английском языке.",
+  "s1_online_note": "Отметьте каждый пункт вместо инициалов.",
+  "s1_photo_note": "(Ваше имя — полное имя, которое вы введёте в подписи ниже.)",
+  "additional": "Дополнительное согласие — Skin and Body by Julia Donis"
+ },
+ "section1_remote": "v2"
+}
