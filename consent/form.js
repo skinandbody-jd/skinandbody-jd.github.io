@@ -114,8 +114,15 @@
 
   document.getElementById("lang-en").addEventListener("click", function () { lang = "en"; render(); });
   document.getElementById("lang-ru").addEventListener("click", function () { lang = "ru"; render(); });
+  function failed() {
+    var root = document.getElementById("form");
+    root.textContent = "";
+    root.appendChild(el("p", { class: "error", text: "The form could not load. Please reload the page or try again later. / " +
+                                                     "Форма не загрузилась. Обновите страницу или попробуйте позже." }));
+  }
   fetch(cfg.form || "form_v1.json", { cache: "no-store" })
-    .then(function (r) { return r.arrayBuffer(); })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.arrayBuffer(); })
     .then(function (buf) { raw = buf; form = JSON.parse(new TextDecoder().decode(buf)); return crypto.subtle.digest("SHA-256", buf); })
-    .then(function (digest) { version = "v" + form.number + "-" + hex(digest).slice(0, 8); render(); });
+    .then(function (digest) { version = "v" + form.number + "-" + hex(digest).slice(0, 8); render(); })
+    .catch(failed);
 })();
