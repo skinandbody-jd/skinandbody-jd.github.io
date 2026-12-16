@@ -1,0 +1,1516 @@
+{
+ "form": "acne_intake",
+ "number": 1,
+ "label": "анкета акне v1",
+ "business": {
+  "name": "Skin & Body by Julia Donis",
+  "person": "Julia Donis, Licensed Esthetician",
+  "email": "skinandbodyassistant@gmail.com"
+ },
+ "source": "Julia's acne intake form (Russian, 2026-12-14), renumbered; English by Claude for Gurgen's review",
+ "ru": {
+  "title": "ACNE CLIENT INTAKE FORM",
+  "intro": "Пожалуйста, заполните анкету перед консультацией. Ваши ответы помогут мне лучше понять историю вашей кожи, выявить возможные факторы, влияющие на развитие акне, и составить индивидуальную программу ухода.",
+  "choose": "Выберите язык анкеты",
+  "privacy_heading": "Конфиденциальность",
+  "privacy": "Ваши ответы видит только Юлия Донис. Они используются только для вашей программы ухода за кожей и хранятся в зашифрованном виде.",
+  "privacy_box": "Я согласен(на), что мои ответы будут использованы только Юлией для программы ухода за кожей и будут надёжно храниться.",
+  "required": "* обязательный вопрос",
+  "other": "Уточните",
+  "button": "Отправить анкету",
+  "sending": "Отправляю…",
+  "thanks": "Спасибо! Анкета отправлена. Юлия ознакомится с ней перед консультацией.",
+  "errors": {
+   "fill": "Пожалуйста, ответьте на вопросы, отмеченные *, и отметьте согласие в начале.",
+   "link": "Ссылка неполная. Пожалуйста, откройте ссылку, которую вы получили, ещё раз.",
+   "send": "Не получилось отправить. Проверьте интернет и попробуйте ещё раз.",
+   "later": "Сейчас слишком много отправок. Пожалуйста, попробуйте через час.",
+   "browser": "Этот браузер не может безопасно отправить анкету. Откройте ссылку в Safari или Chrome."
+  },
+  "draft": "ТЕСТ — пожалуйста, не заполняйте.",
+  "date_hint": "ДД.ММ.ГГГГ"
+ },
+ "en": {
+  "title": "ACNE CLIENT INTAKE FORM",
+  "intro": "Please fill out this form before your consultation. Your answers will help me better understand your skin's history, spot possible factors behind your acne, and create a personalized skincare program for you.",
+  "choose": "Choose the form language",
+  "privacy_heading": "Privacy",
+  "privacy": "Only Julia Donis sees your answers. They are used only for your skincare program and are stored encrypted.",
+  "privacy_box": "I agree that my answers will be used only by Julia for my skincare program and stored securely.",
+  "required": "* required question",
+  "other": "Please specify",
+  "button": "Send the form",
+  "sending": "Sending…",
+  "thanks": "Thank you! Your form has been sent. Julia will review it before your consultation.",
+  "errors": {
+   "fill": "Please answer the questions marked * and tick the privacy box at the top.",
+   "link": "This link is not complete. Please open the link you received again.",
+   "send": "Could not send. Please check your connection and try again.",
+   "later": "Too many submissions right now. Please try again in an hour.",
+   "browser": "This browser can't send the form securely. Please open the link in Safari or Chrome."
+  },
+  "draft": "TEST — please do not fill out.",
+  "date_hint": "MM/DD/YYYY"
+ },
+ "sections": [
+  {
+   "id": "general",
+   "num": "01",
+   "ru": "Общая информация",
+   "en": "General information",
+   "questions": [
+    {
+     "id": "name",
+     "type": "text",
+     "required": true,
+     "autocomplete": "name",
+     "ru": "Имя и фамилия",
+     "en": "First and last name",
+     "n": 1
+    },
+    {
+     "id": "dob",
+     "type": "date",
+     "required": true,
+     "ru": "Дата рождения",
+     "en": "Date of birth",
+     "n": 2
+    },
+    {
+     "id": "phone",
+     "type": "phone",
+     "required": true,
+     "ru": "Номер телефона",
+     "en": "Phone number",
+     "n": 3
+    },
+    {
+     "id": "work",
+     "type": "multi",
+     "ru": "Связана ли ваша профессиональная деятельность со следующими факторами?",
+     "en": "Does your work involve any of the following?",
+     "options": [
+      {
+       "k": "chemicals",
+       "ru": "Контакт с химическими веществами",
+       "en": "Contact with chemicals"
+      },
+      {
+       "k": "dust",
+       "ru": "Загрязнённая или запылённая рабочая среда",
+       "en": "A dirty or dusty work environment"
+      },
+      {
+       "k": "masks",
+       "ru": "Длительное ношение масок",
+       "en": "Wearing a mask for long periods"
+      },
+      {
+       "k": "gloves",
+       "ru": "Ношение защитных перчаток",
+       "en": "Wearing protective gloves"
+      },
+      {
+       "k": "helmets",
+       "ru": "Ношение шлемов или головных уборов",
+       "en": "Wearing helmets or headwear"
+      },
+      {
+       "k": "heat",
+       "ru": "Повышенная температура и влажность",
+       "en": "High heat and humidity"
+      },
+      {
+       "k": "other",
+       "ru": "Другое",
+       "en": "Other",
+       "other": true
+      },
+      {
+       "k": "none",
+       "ru": "Ничего из перечисленного",
+       "en": "None of the above",
+       "exclusive": true
+      }
+     ],
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": "skin",
+   "num": "02",
+   "ru": "История вашей кожи",
+   "en": "Your skin history",
+   "questions": [
+    {
+     "id": "acne_age",
+     "type": "text",
+     "ru": "В каком возрасте у вас впервые появилось акне?",
+     "en": "How old were you when you first got acne?",
+     "n": 5
+    },
+    {
+     "id": "zones",
+     "type": "multi",
+     "ru": "В каких зонах вас беспокоят высыпания?",
+     "en": "Where do you get breakouts?",
+     "options": [
+      {
+       "k": "forehead",
+       "ru": "Лоб",
+       "en": "Forehead"
+      },
+      {
+       "k": "temples",
+       "ru": "Виски",
+       "en": "Temples"
+      },
+      {
+       "k": "cheeks",
+       "ru": "Щёки",
+       "en": "Cheeks"
+      },
+      {
+       "k": "nose",
+       "ru": "Нос",
+       "en": "Nose"
+      },
+      {
+       "k": "chin",
+       "ru": "Подбородок",
+       "en": "Chin"
+      },
+      {
+       "k": "jawline",
+       "ru": "Линия нижней челюсти",
+       "en": "Jawline"
+      },
+      {
+       "k": "neck",
+       "ru": "Шея",
+       "en": "Neck"
+      },
+      {
+       "k": "chest",
+       "ru": "Грудь",
+       "en": "Chest"
+      },
+      {
+       "k": "back",
+       "ru": "Спина",
+       "en": "Back"
+      },
+      {
+       "k": "shoulders",
+       "ru": "Плечи",
+       "en": "Shoulders"
+      }
+     ],
+     "n": 6
+    },
+    {
+     "id": "concerns",
+     "type": "multi",
+     "ru": "Какие проблемы кожи вас беспокоят?",
+     "en": "Which skin concerns bother you?",
+     "options": [
+      {
+       "k": "blackheads",
+       "ru": "Чёрные точки",
+       "en": "Blackheads"
+      },
+      {
+       "k": "closed_comedones",
+       "ru": "Закрытые комедоны",
+       "en": "Closed comedones (small bumps under the skin)"
+      },
+      {
+       "k": "inflamed",
+       "ru": "Воспалительные высыпания",
+       "en": "Inflamed breakouts"
+      },
+      {
+       "k": "deep_painful",
+       "ru": "Глубокие болезненные высыпания",
+       "en": "Deep, painful breakouts"
+      },
+      {
+       "k": "oiliness",
+       "ru": "Повышенная жирность",
+       "en": "Excess oil"
+      },
+      {
+       "k": "dryness",
+       "ru": "Сухость и шелушение",
+       "en": "Dryness and flaking"
+      },
+      {
+       "k": "redness",
+       "ru": "Покраснение",
+       "en": "Redness"
+      },
+      {
+       "k": "pih",
+       "ru": "Пигментация после акне",
+       "en": "Dark marks after acne"
+      },
+      {
+       "k": "pie",
+       "ru": "Красные пятна после акне",
+       "en": "Red marks after acne"
+      },
+      {
+       "k": "scars",
+       "ru": "Рубцы и неровная текстура кожи",
+       "en": "Scars and uneven skin texture"
+      }
+     ],
+     "n": 7
+    },
+    {
+     "id": "frequency",
+     "type": "single",
+     "ru": "Как часто появляются новые высыпания?",
+     "en": "How often do new breakouts appear?",
+     "options": [
+      {
+       "k": "daily",
+       "ru": "Ежедневно",
+       "en": "Every day"
+      },
+      {
+       "k": "weekly",
+       "ru": "Несколько раз в неделю",
+       "en": "A few times a week"
+      },
+      {
+       "k": "monthly",
+       "ru": "Несколько раз в месяц",
+       "en": "A few times a month"
+      },
+      {
+       "k": "periodic",
+       "ru": "Периодически",
+       "en": "Now and then"
+      }
+     ],
+     "n": 8
+    },
+    {
+     "id": "clear_periods",
+     "type": "single",
+     "ru": "Были ли периоды, когда ваша кожа полностью или значительно очищалась?",
+     "en": "Have there been times when your skin cleared up completely or mostly?",
+     "options": [
+      {
+       "k": "yes",
+       "ru": "Да",
+       "en": "Yes"
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No"
+      }
+     ],
+     "followup": {
+      "when": [
+       "yes"
+      ],
+      "ru": "Если да, с чем вы связываете улучшение?",
+      "en": "If yes, what do you think helped?"
+     },
+     "n": 9
+    },
+    {
+     "id": "family",
+     "type": "single",
+     "ru": "Есть ли у ваших близких родственников акне или была ли у них эта проблема ранее?",
+     "en": "Do any of your close relatives have acne now, or did they have it in the past?",
+     "options": [
+      {
+       "k": "yes",
+       "ru": "Да",
+       "en": "Yes"
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No"
+      },
+      {
+       "k": "dk",
+       "ru": "Не знаю",
+       "en": "I don't know"
+      }
+     ],
+     "n": 10
+    },
+    {
+     "id": "triggers",
+     "type": "multi",
+     "ru": "Замечали ли вы ухудшение состояния кожи под воздействием следующих факторов?",
+     "en": "Have you noticed your skin getting worse because of any of the following?",
+     "options": [
+      {
+       "k": "stress",
+       "ru": "Стресс",
+       "en": "Stress"
+      },
+      {
+       "k": "sleep",
+       "ru": "Недостаток сна",
+       "en": "Not enough sleep"
+      },
+      {
+       "k": "hormones",
+       "ru": "Гормональные изменения",
+       "en": "Hormonal changes"
+      },
+      {
+       "k": "foods",
+       "ru": "Определённые продукты питания",
+       "en": "Certain foods"
+      },
+      {
+       "k": "cosmetics",
+       "ru": "Косметические средства",
+       "en": "Skincare or makeup products"
+      },
+      {
+       "k": "sweat",
+       "ru": "Физические нагрузки и потоотделение",
+       "en": "Exercise and sweating"
+      },
+      {
+       "k": "climate",
+       "ru": "Смена климата",
+       "en": "A change of climate"
+      },
+      {
+       "k": "other",
+       "ru": "Другое",
+       "en": "Other",
+       "other": true
+      },
+      {
+       "k": "no_pattern",
+       "ru": "Не замечаю закономерности",
+       "en": "I haven't noticed a pattern",
+       "exclusive": true
+      }
+     ],
+     "n": 11
+    },
+    {
+     "id": "sensations",
+     "type": "multi",
+     "ru": "Какие ощущения и особенности кожи вы замечаете?",
+     "en": "What do you notice about how your skin feels and behaves?",
+     "options": [
+      {
+       "k": "tight",
+       "ru": "Стянутость после умывания",
+       "en": "Tightness after washing"
+      },
+      {
+       "k": "flaking",
+       "ru": "Шелушение",
+       "en": "Flaking"
+      },
+      {
+       "k": "sensitive",
+       "ru": "Повышенная чувствительность",
+       "en": "Sensitivity"
+      },
+      {
+       "k": "redness",
+       "ru": "Склонность к покраснению",
+       "en": "A tendency to get red"
+      },
+      {
+       "k": "shine",
+       "ru": "Быстрое появление жирного блеска",
+       "en": "Gets shiny quickly"
+      },
+      {
+       "k": "none",
+       "ru": "Ничего из перечисленного",
+       "en": "None of the above",
+       "exclusive": true
+      }
+     ],
+     "n": 12
+    }
+   ]
+  },
+  {
+   "id": "treatment",
+   "num": "03",
+   "ru": "История лечения акне",
+   "en": "Acne treatment history",
+   "questions": [
+    {
+     "id": "specialists",
+     "type": "multi",
+     "ru": "Обращались ли вы ранее к специалистам по поводу акне?",
+     "en": "Have you seen any specialists about your acne before?",
+     "options": [
+      {
+       "k": "dermatologist",
+       "ru": "Дерматолог",
+       "en": "Dermatologist"
+      },
+      {
+       "k": "esthetician",
+       "ru": "Косметолог-эстетист",
+       "en": "Esthetician"
+      },
+      {
+       "k": "endocrinologist",
+       "ru": "Эндокринолог",
+       "en": "Endocrinologist"
+      },
+      {
+       "k": "gynecologist",
+       "ru": "Гинеколог",
+       "en": "Gynecologist"
+      },
+      {
+       "k": "other",
+       "ru": "Другой специалист",
+       "en": "Another specialist",
+       "other": true
+      },
+      {
+       "k": "none",
+       "ru": "Не обращались",
+       "en": "I haven't seen anyone",
+       "exclusive": true
+      }
+     ],
+     "n": 13
+    },
+    {
+     "id": "products",
+     "type": "multi",
+     "ru": "Какие средства и препараты против акне вы использовали ранее или используете сейчас?",
+     "en": "Which acne products or medications have you used in the past or use now?",
+     "options": [
+      {
+       "k": "bpo",
+       "ru": "Бензоилпероксид (Benzoyl Peroxide)",
+       "en": "Benzoyl peroxide"
+      },
+      {
+       "k": "salicylic",
+       "ru": "Салициловая кислота",
+       "en": "Salicylic acid"
+      },
+      {
+       "k": "azelaic",
+       "ru": "Азелаиновая кислота",
+       "en": "Azelaic acid"
+      },
+      {
+       "k": "mandelic",
+       "ru": "Миндальная кислота",
+       "en": "Mandelic acid"
+      },
+      {
+       "k": "glycolic",
+       "ru": "Гликолевая кислота",
+       "en": "Glycolic acid"
+      },
+      {
+       "k": "retinol",
+       "ru": "Ретинол",
+       "en": "Retinol"
+      },
+      {
+       "k": "adapalene",
+       "ru": "Адапален (Differin)",
+       "en": "Adapalene (Differin)"
+      },
+      {
+       "k": "tretinoin",
+       "ru": "Третиноин (Retin-A)",
+       "en": "Tretinoin (Retin-A)"
+      },
+      {
+       "k": "tazarotene",
+       "ru": "Тазаротен (Tazorac)",
+       "en": "Tazarotene (Tazorac)"
+      },
+      {
+       "k": "topical_abx",
+       "ru": "Наружные антибиотики",
+       "en": "Topical antibiotics"
+      },
+      {
+       "k": "oral_abx",
+       "ru": "Антибиотики для приёма внутрь",
+       "en": "Oral antibiotics"
+      },
+      {
+       "k": "isotretinoin",
+       "ru": "Изотретиноин (Accutane)",
+       "en": "Isotretinoin (Accutane)"
+      },
+      {
+       "k": "spironolactone",
+       "ru": "Спиронолактон",
+       "en": "Spironolactone"
+      },
+      {
+       "k": "hormonal_bc",
+       "ru": "Гормональные контрацептивы",
+       "en": "Hormonal birth control"
+      },
+      {
+       "k": "proactiv",
+       "ru": "Proactiv",
+       "en": "Proactiv"
+      },
+      {
+       "k": "curology",
+       "ru": "Curology",
+       "en": "Curology"
+      },
+      {
+       "k": "other",
+       "ru": "Другие препараты",
+       "en": "Other products or medications",
+       "other": true
+      },
+      {
+       "k": "none",
+       "ru": "Ничего из перечисленного",
+       "en": "None of the above",
+       "exclusive": true
+      }
+     ],
+     "n": 14
+    },
+    {
+     "id": "isotretinoin",
+     "type": "single",
+     "required": true,
+     "ru": "Принимаете ли вы сейчас или принимали ранее изотретиноин (Accutane)?",
+     "en": "Are you taking isotretinoin (Accutane) now, or have you taken it before?",
+     "options": [
+      {
+       "k": "now",
+       "ru": "Принимаю сейчас",
+       "en": "I'm taking it now"
+      },
+      {
+       "k": "lt1m",
+       "ru": "Закончил(а) менее месяца назад",
+       "en": "Finished less than a month ago"
+      },
+      {
+       "k": "1to6m",
+       "ru": "Закончил(а) 1–6 месяцев назад",
+       "en": "Finished 1–6 months ago"
+      },
+      {
+       "k": "6to12m",
+       "ru": "Закончил(а) 6–12 месяцев назад",
+       "en": "Finished 6–12 months ago"
+      },
+      {
+       "k": "gt1y",
+       "ru": "Закончил(а) более года назад",
+       "en": "Finished more than a year ago"
+      },
+      {
+       "k": "never",
+       "ru": "Никогда не принимал(а)",
+       "en": "Never taken it"
+      }
+     ],
+     "n": 15
+    },
+    {
+     "id": "actives_now",
+     "type": "single",
+     "required": true,
+     "ru": "Используете ли вы сейчас активные средства против акне или рецептурные препараты для кожи?",
+     "en": "Are you currently using any active acne products or prescription skin medications?",
+     "options": [
+      {
+       "k": "yes",
+       "ru": "Да",
+       "en": "Yes"
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No"
+      }
+     ],
+     "followup": {
+      "when": [
+       "yes"
+      ],
+      "ru": "Если да, укажите название, концентрацию, частоту и дату последнего применения.",
+      "en": "If yes, list the name, strength, how often you use it, and when you last used it."
+     },
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": "procedures",
+   "num": "04",
+   "ru": "Косметологические процедуры",
+   "en": "Professional treatments",
+   "questions": [
+    {
+     "id": "procedures_past",
+     "type": "multi",
+     "ru": "Какие косметологические процедуры вы проходили ранее?",
+     "en": "Which professional skin treatments have you had before?",
+     "options": [
+      {
+       "k": "peel",
+       "ru": "Химический пилинг",
+       "en": "Chemical peel"
+      },
+      {
+       "k": "extractions",
+       "ru": "Механическая чистка лица",
+       "en": "Facial with extractions"
+      },
+      {
+       "k": "microderm",
+       "ru": "Микродермабразия",
+       "en": "Microdermabrasion"
+      },
+      {
+       "k": "dermabrasion",
+       "ru": "Дермабразия",
+       "en": "Dermabrasion"
+      },
+      {
+       "k": "none",
+       "ru": "Ничего из перечисленного",
+       "en": "None of the above",
+       "exclusive": true
+      }
+     ],
+     "n": 17
+    },
+    {
+     "id": "procedure_last",
+     "type": "text",
+     "ru": "Когда и какую косметологическую процедуру вы проходили в последний раз?",
+     "en": "What was your most recent professional skin treatment, and when?",
+     "n": 18
+    },
+    {
+     "id": "reactions",
+     "type": "multi",
+     "ru": "Были ли у вас нежелательные реакции после косметологических процедур?",
+     "en": "Have you had any bad reactions after a professional skin treatment?",
+     "options": [
+      {
+       "k": "redness",
+       "ru": "Сильное покраснение",
+       "en": "Severe redness"
+      },
+      {
+       "k": "swelling",
+       "ru": "Отёк",
+       "en": "Swelling"
+      },
+      {
+       "k": "burn",
+       "ru": "Ожог",
+       "en": "A burn"
+      },
+      {
+       "k": "pigmentation",
+       "ru": "Пигментация",
+       "en": "Dark spots"
+      },
+      {
+       "k": "flare",
+       "ru": "Обострение акне",
+       "en": "An acne flare-up"
+      },
+      {
+       "k": "allergic",
+       "ru": "Аллергическая реакция",
+       "en": "An allergic reaction"
+      },
+      {
+       "k": "other",
+       "ru": "Другое",
+       "en": "Other",
+       "other": true
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No",
+       "exclusive": true
+      }
+     ],
+     "n": 19
+    },
+    {
+     "id": "waxing",
+     "type": "single",
+     "required": true,
+     "ru": "Проводили ли вы восковую депиляцию лица в течение последних 7 дней?",
+     "en": "Have you had any facial waxing in the last 7 days?",
+     "options": [
+      {
+       "k": "yes",
+       "ru": "Да",
+       "en": "Yes"
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No"
+      }
+     ],
+     "n": 20
+    }
+   ]
+  },
+  {
+   "id": "medical",
+   "num": "05",
+   "ru": "Медицинский анамнез",
+   "en": "Medical history",
+   "questions": [
+    {
+     "id": "conditions",
+     "type": "multi",
+     "ru": "Есть ли у вас диагностированные заболевания или медицинские состояния?",
+     "en": "Have you been diagnosed with any medical conditions?",
+     "options": [
+      {
+       "k": "thyroid",
+       "ru": "Заболевания щитовидной железы",
+       "en": "A thyroid condition"
+      },
+      {
+       "k": "pcos",
+       "ru": "Синдром поликистозных яичников (PCOS)",
+       "en": "Polycystic ovary syndrome (PCOS)"
+      },
+      {
+       "k": "diabetes",
+       "ru": "Сахарный диабет",
+       "en": "Diabetes"
+      },
+      {
+       "k": "autoimmune",
+       "ru": "Аутоиммунные заболевания",
+       "en": "An autoimmune disease"
+      },
+      {
+       "k": "gi",
+       "ru": "Заболевания желудочно-кишечного тракта",
+       "en": "A digestive (GI) condition"
+      },
+      {
+       "k": "bleeding",
+       "ru": "Нарушения свёртываемости крови, включая гемофилию",
+       "en": "A bleeding or clotting disorder, including hemophilia"
+      },
+      {
+       "k": "epilepsy",
+       "ru": "Эпилепсия",
+       "en": "Epilepsy"
+      },
+      {
+       "k": "eczema",
+       "ru": "Экзема",
+       "en": "Eczema"
+      },
+      {
+       "k": "psoriasis",
+       "ru": "Псориаз",
+       "en": "Psoriasis"
+      },
+      {
+       "k": "rosacea",
+       "ru": "Розацеа",
+       "en": "Rosacea"
+      },
+      {
+       "k": "dermatitis",
+       "ru": "Дерматит",
+       "en": "Dermatitis"
+      },
+      {
+       "k": "herpes",
+       "ru": "Герпес",
+       "en": "Herpes (cold sores)"
+      },
+      {
+       "k": "cancer",
+       "ru": "Онкологические заболевания",
+       "en": "Cancer"
+      },
+      {
+       "k": "other",
+       "ru": "Другие заболевания",
+       "en": "Other conditions",
+       "other": true
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No",
+       "exclusive": true
+      }
+     ],
+     "n": 21
+    },
+    {
+     "id": "medications",
+     "type": "single",
+     "required": true,
+     "ru": "Принимаете ли вы в настоящее время лекарственные препараты, включая препараты, разжижающие кровь или повышающие чувствительность к солнцу?",
+     "en": "Are you currently taking any medications, including blood thinners or medications that make you more sensitive to the sun?",
+     "options": [
+      {
+       "k": "yes",
+       "ru": "Да",
+       "en": "Yes"
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No"
+      }
+     ],
+     "followup": {
+      "when": [
+       "yes"
+      ],
+      "ru": "Если да, укажите названия.",
+      "en": "If yes, please list them."
+     },
+     "n": 22
+    },
+    {
+     "id": "allergies",
+     "type": "single",
+     "required": true,
+     "ru": "Есть ли у вас аллергия на лекарственные препараты, косметические компоненты или продукты питания?",
+     "en": "Are you allergic to any medications, skincare ingredients or foods?",
+     "options": [
+      {
+       "k": "yes",
+       "ru": "Да",
+       "en": "Yes"
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No"
+      },
+      {
+       "k": "dk",
+       "ru": "Не знаю",
+       "en": "I don't know"
+      }
+     ],
+     "followup": {
+      "when": [
+       "yes"
+      ],
+      "ru": "Если да, укажите какая.",
+      "en": "If yes, please describe."
+     },
+     "n": 23
+    },
+    {
+     "id": "current",
+     "type": "multi",
+     "required": true,
+     "ru": "Есть ли у вас в настоящее время какие-либо из следующих состояний?",
+     "en": "Do you have any of the following right now?",
+     "options": [
+      {
+       "k": "herpes_active",
+       "ru": "Активный герпес",
+       "en": "An active cold sore (herpes)"
+      },
+      {
+       "k": "infection",
+       "ru": "Инфекционные заболевания",
+       "en": "An infection"
+      },
+      {
+       "k": "wounds",
+       "ru": "Открытые раны или повреждения кожи",
+       "en": "Open wounds or broken skin"
+      },
+      {
+       "k": "sunburn",
+       "ru": "Солнечный ожог",
+       "en": "Sunburn"
+      },
+      {
+       "k": "fever",
+       "ru": "Повышенная температура тела",
+       "en": "A fever"
+      },
+      {
+       "k": "none",
+       "ru": "Ничего из перечисленного",
+       "en": "None of the above",
+       "exclusive": true
+      }
+     ],
+     "n": 24
+    }
+   ]
+  },
+  {
+   "id": "hormonal",
+   "num": "06",
+   "ru": "Гормональный фон",
+   "en": "Hormones",
+   "questions": [
+    {
+     "id": "cycle",
+     "type": "single",
+     "ru": "Регулярен ли ваш менструальный цикл?",
+     "en": "Is your menstrual cycle regular?",
+     "options": [
+      {
+       "k": "yes",
+       "ru": "Да",
+       "en": "Yes"
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No"
+      },
+      {
+       "k": "absent",
+       "ru": "Менструации отсутствуют",
+       "en": "I don't have periods"
+      },
+      {
+       "k": "na",
+       "ru": "Не применимо",
+       "en": "Not applicable"
+      }
+     ],
+     "n": 25
+    },
+    {
+     "id": "cycle_flare",
+     "type": "single",
+     "ru": "Замечаете ли вы ухудшение состояния кожи перед менструацией или во время неё?",
+     "en": "Does your skin get worse before or during your period?",
+     "options": [
+      {
+       "k": "yes",
+       "ru": "Да",
+       "en": "Yes"
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No"
+      },
+      {
+       "k": "sometimes",
+       "ru": "Иногда",
+       "en": "Sometimes"
+      },
+      {
+       "k": "na",
+       "ru": "Не применимо",
+       "en": "Not applicable"
+      }
+     ],
+     "n": 26
+    },
+    {
+     "id": "hormones",
+     "type": "multi",
+     "ru": "Используете ли вы гормональные препараты или гормональные контрацептивы?",
+     "en": "Do you use any hormonal medications or hormonal birth control?",
+     "options": [
+      {
+       "k": "pill",
+       "ru": "Противозачаточные таблетки",
+       "en": "Birth control pills"
+      },
+      {
+       "k": "iud",
+       "ru": "Гормональная спираль",
+       "en": "Hormonal IUD"
+      },
+      {
+       "k": "implant",
+       "ru": "Гормональный имплант",
+       "en": "Hormonal implant"
+      },
+      {
+       "k": "shot",
+       "ru": "Гормональные инъекции",
+       "en": "Hormone injections"
+      },
+      {
+       "k": "hrt",
+       "ru": "Заместительная гормональная терапия",
+       "en": "Hormone replacement therapy"
+      },
+      {
+       "k": "testosterone",
+       "ru": "Тестостерон",
+       "en": "Testosterone"
+      },
+      {
+       "k": "other",
+       "ru": "Другие гормональные препараты",
+       "en": "Other hormonal medications",
+       "other": true
+      },
+      {
+       "k": "no",
+       "ru": "Нет",
+       "en": "No",
+       "exclusive": true
+      }
+     ],
+     "followup": {
+      "when": [
+       "pill",
+       "iud",
+       "implant",
+       "shot",
+       "hrt",
+       "testosterone",
+       "other"
+      ],
+      "ru": "Если да, укажите название и как давно используете. Сообщите, если начинали, меняли или прекращали приём в течение последних 6 месяцев.",
+      "en": "If yes, list the name and how long you've used it. Please mention if you started, changed or stopped it in the last 6 months."
+     },
+     "n": 27
+    },
+    {
+     "id": "pregnancy",
+     "type": "multi",
+     "required": true,
+     "ru": "Относится ли к вам что-либо из перечисленного?",
+     "en": "Do any of these apply to you?",
+     "options": [
+      {
+       "k": "pregnant",
+       "ru": "Беременность",
+       "en": "Pregnant"
+      },
+      {
+       "k": "planning",
+       "ru": "Планирование беременности",
+       "en": "Planning a pregnancy"
+      },
+      {
+       "k": "breastfeeding",
+       "ru": "Грудное вскармливание",
+       "en": "Breastfeeding"
+      },
+      {
+       "k": "postpartum",
+       "ru": "Послеродовой период",
+       "en": "Postpartum"
+      },
+      {
+       "k": "menopause",
+       "ru": "Перименопауза или менопауза",
+       "en": "Perimenopause or menopause"
+      },
+      {
+       "k": "none",
+       "ru": "Ничего из перечисленного",
+       "en": "None of the above",
+       "exclusive": true
+      }
+     ],
+     "n": 28
+    }
+   ]
+  },
+  {
+   "id": "homecare",
+   "num": "07",
+   "ru": "Текущий домашний уход",
+   "en": "Your current skincare routine",
+   "questions": [
+    {
+     "id": "spf",
+     "type": "single",
+     "ru": "Как часто вы используете солнцезащитное средство?",
+     "en": "How often do you use sunscreen?",
+     "options": [
+      {
+       "k": "daily",
+       "ru": "Ежедневно",
+       "en": "Every day"
+      },
+      {
+       "k": "sunny",
+       "ru": "Только в солнечную погоду",
+       "en": "Only when it's sunny"
+      },
+      {
+       "k": "outdoors",
+       "ru": "Только при длительном пребывании на улице",
+       "en": "Only when I'm outside for a long time"
+      },
+      {
+       "k": "sometimes",
+       "ru": "Иногда",
+       "en": "Sometimes"
+      },
+      {
+       "k": "never",
+       "ru": "Не использую",
+       "en": "I don't use it"
+      }
+     ],
+     "n": 29
+    },
+    {
+     "id": "makeup",
+     "type": "single",
+     "ru": "Как часто вы используете декоративную косметику?",
+     "en": "How often do you wear makeup?",
+     "options": [
+      {
+       "k": "daily",
+       "ru": "Ежедневно",
+       "en": "Every day"
+      },
+      {
+       "k": "weekly",
+       "ru": "Несколько раз в неделю",
+       "en": "A few times a week"
+      },
+      {
+       "k": "rarely",
+       "ru": "Редко",
+       "en": "Rarely"
+      },
+      {
+       "k": "never",
+       "ru": "Не использую",
+       "en": "I don't wear makeup"
+      }
+     ],
+     "followup": {
+      "when": [
+       "daily",
+       "weekly",
+       "rarely"
+      ],
+      "ru": "Укажите название тонального средства, консилера или пудры, если используете.",
+      "en": "If you use foundation, concealer or powder, please list the brand and product."
+     },
+     "n": 30
+    }
+   ]
+  },
+  {
+   "id": "lifestyle",
+   "num": "08",
+   "ru": "Питание и образ жизни",
+   "en": "Diet and lifestyle",
+   "questions": [
+    {
+     "id": "foods",
+     "type": "multi",
+     "ru": "Какие из перечисленных продуктов регулярно присутствуют в вашем рационе?",
+     "en": "Which of these are a regular part of your diet?",
+     "options": [
+      {
+       "k": "milk",
+       "ru": "Коровье молоко",
+       "en": "Cow's milk"
+      },
+      {
+       "k": "cheese",
+       "ru": "Сыр",
+       "en": "Cheese"
+      },
+      {
+       "k": "yogurt",
+       "ru": "Йогурт",
+       "en": "Yogurt"
+      },
+      {
+       "k": "ice_cream",
+       "ru": "Мороженое",
+       "en": "Ice cream"
+      },
+      {
+       "k": "sweets",
+       "ru": "Сладости",
+       "en": "Sweets"
+      },
+      {
+       "k": "sugary_drinks",
+       "ru": "Сладкие напитки",
+       "en": "Sugary drinks"
+      },
+      {
+       "k": "white_bread",
+       "ru": "Белый хлеб и выпечка",
+       "en": "White bread and pastries"
+      },
+      {
+       "k": "fast_food",
+       "ru": "Фастфуд",
+       "en": "Fast food"
+      },
+      {
+       "k": "seaweed",
+       "ru": "Морские водоросли",
+       "en": "Seaweed"
+      },
+      {
+       "k": "none",
+       "ru": "Ничего из перечисленного",
+       "en": "None of the above",
+       "exclusive": true
+      }
+     ],
+     "n": 31
+    },
+    {
+     "id": "protein",
+     "type": "multi",
+     "ru": "Употребляете ли вы протеиновые коктейли, батончики или спортивное питание?",
+     "en": "Do you use protein shakes, protein bars or sports supplements?",
+     "options": [
+      {
+       "k": "whey",
+       "ru": "Сывороточный протеин (Whey Protein)",
+       "en": "Whey protein"
+      },
+      {
+       "k": "casein",
+       "ru": "Казеиновый протеин",
+       "en": "Casein protein"
+      },
+      {
+       "k": "plant",
+       "ru": "Растительный протеин",
+       "en": "Plant protein"
+      },
+      {
+       "k": "other",
+       "ru": "Другие спортивные добавки",
+       "en": "Other sports supplements",
+       "other": true
+      },
+      {
+       "k": "unknown",
+       "ru": "Не знаю состав",
+       "en": "I'm not sure what's in them"
+      },
+      {
+       "k": "none",
+       "ru": "Не употребляю",
+       "en": "I don't use them",
+       "exclusive": true
+      }
+     ],
+     "n": 32
+    },
+    {
+     "id": "supplements",
+     "type": "multi",
+     "ru": "Какие витамины и пищевые добавки вы принимаете?",
+     "en": "Which vitamins and supplements do you take?",
+     "options": [
+      {
+       "k": "b12",
+       "ru": "Витамин B12",
+       "en": "Vitamin B12"
+      },
+      {
+       "k": "b_complex",
+       "ru": "Комплекс витаминов группы B",
+       "en": "B-complex"
+      },
+      {
+       "k": "biotin",
+       "ru": "Биотин",
+       "en": "Biotin"
+      },
+      {
+       "k": "iodine",
+       "ru": "Йод",
+       "en": "Iodine"
+      },
+      {
+       "k": "kelp",
+       "ru": "Келп (Kelp)",
+       "en": "Kelp"
+      },
+      {
+       "k": "multi",
+       "ru": "Мультивитамины",
+       "en": "Multivitamins"
+      },
+      {
+       "k": "other",
+       "ru": "Другие добавки",
+       "en": "Other supplements",
+       "other": true
+      },
+      {
+       "k": "none",
+       "ru": "Не принимаю",
+       "en": "I don't take any",
+       "exclusive": true
+      }
+     ],
+     "n": 33
+    },
+    {
+     "id": "sleep",
+     "type": "single",
+     "ru": "Сколько часов в сутки вы обычно спите?",
+     "en": "How many hours do you usually sleep a night?",
+     "options": [
+      {
+       "k": "lt5",
+       "ru": "Менее 5 часов",
+       "en": "Less than 5 hours"
+      },
+      {
+       "k": "5to6",
+       "ru": "5–6 часов",
+       "en": "5–6 hours"
+      },
+      {
+       "k": "7to8",
+       "ru": "7–8 часов",
+       "en": "7–8 hours"
+      },
+      {
+       "k": "gt8",
+       "ru": "Более 8 часов",
+       "en": "More than 8 hours"
+      }
+     ],
+     "n": 34
+    },
+    {
+     "id": "habits",
+     "type": "multi",
+     "ru": "Какие из перечисленных привычек относятся к вам?",
+     "en": "Which of these habits apply to you?",
+     "options": [
+      {
+       "k": "touch",
+       "ru": "Часто трогаю лицо руками",
+       "en": "I often touch my face"
+      },
+      {
+       "k": "pick",
+       "ru": "Самостоятельно выдавливаю высыпания",
+       "en": "I pick or squeeze my breakouts"
+      },
+      {
+       "k": "sweat_sport",
+       "ru": "Занимаюсь спортом с интенсивным потоотделением",
+       "en": "I do workouts that make me sweat a lot"
+      },
+      {
+       "k": "makeup_night",
+       "ru": "Иногда оставляю макияж на ночь",
+       "en": "I sometimes sleep in my makeup"
+      },
+      {
+       "k": "smoke",
+       "ru": "Курю или использую электронные сигареты",
+       "en": "I smoke or vape"
+      },
+      {
+       "k": "none",
+       "ru": "Ничего из перечисленного",
+       "en": "None of the above",
+       "exclusive": true
+      }
+     ],
+     "n": 35
+    }
+   ]
+  },
+  {
+   "id": "readiness",
+   "num": "09",
+   "ru": "Готовность к программе",
+   "en": "Getting ready for your program",
+   "questions": [
+    {
+     "id": "ready",
+     "type": "multi",
+     "ru": "Готовы ли вы соблюдать следующие рекомендации для достижения результата?",
+     "en": "Are you ready to follow these recommendations to get results?",
+     "options": [
+      {
+       "k": "homecare",
+       "ru": "При необходимости изменить домашний уход",
+       "en": "Change my home care if needed"
+      },
+      {
+       "k": "routine",
+       "ru": "Ежедневно соблюдать утренний и вечерний режим ухода",
+       "en": "Follow a morning and evening routine every day"
+      },
+      {
+       "k": "visits",
+       "ru": "Регулярно посещать специалиста",
+       "en": "Come in for regular visits"
+      },
+      {
+       "k": "contact",
+       "ru": "Поддерживать связь со специалистом между визитами",
+       "en": "Keep in touch between visits"
+      },
+      {
+       "k": "lifestyle",
+       "ru": "При необходимости скорректировать питание и привычки",
+       "en": "Adjust my diet and habits if needed"
+      },
+      {
+       "k": "discuss",
+       "ru": "Хотели бы сначала обсудить условия программы",
+       "en": "I'd like to talk about the program first"
+      }
+     ],
+     "n": 36
+    },
+    {
+     "id": "extra",
+     "type": "text",
+     "long": true,
+     "ru": "Есть ли дополнительная информация о вашей коже, здоровье или образе жизни, которой вы хотели бы поделиться?",
+     "en": "Is there anything else about your skin, health or lifestyle you'd like to share?",
+     "n": 37
+    }
+   ]
+  }
+ ]
+}
